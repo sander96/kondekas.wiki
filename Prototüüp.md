@@ -23,7 +23,7 @@
 * Toote ostnud kasutajate hinnangud ja arvustused
 * Kui kasutaja on ostnud antud toodet, siis saab kirjutada arvustuse ning anda hinnangu.
 * Komponent, mis sisaldab sarnaseid tooteid.
-[Pilt](https://drive.google.com/open?id=19MRo53XPLjbK_mebnq_Guu6C70pb6xep)
+* [Pilt](https://drive.google.com/open?id=19MRo53XPLjbK_mebnq_Guu6C70pb6xep)
 
 # Sisselogimise leht
 * Esimene võimalus: email, parool.
