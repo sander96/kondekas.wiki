@@ -10,6 +10,7 @@ Veebirakenduse tegemiseks kasutame **MEAN stack**i:
 * **N**ode.js
 
 Põhiliselt kasutame JavaScripti, TypeScripti ja HTML-i.
+Testkeskkonnaks on Heroku: [testkeskkond](http://kondekas.herokuapp.com/).
 
 ## Meeskond
 
@@ -17,7 +18,7 @@ Põhiliselt kasutame JavaScripti, TypeScripti ja HTML-i.
 * Markus Saarniit - front-end
 * Herman Meier - front-end
 
-Ülesandeid teeme iseseisvalt kodus. Slackis hoiame kursis üksteist, millega hetkel tegeleme. Probleemide tekkimisel arutame Slackis või saame kokku. Ülesandeid üritame jaotada võrdselt, vabatahtlikkuse alusel.
+Ülesandeid teeme iseseisvalt. Slackis hoiame üksteist oma tegevustega kursis. Probleemide tekkimisel arutame Slackis või saame kokku. Ülesandeid üritame jaotada võrdselt, vabatahtlikkuse alusel.
 
 ## Ajakava
 
