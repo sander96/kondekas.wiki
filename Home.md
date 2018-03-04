@@ -1,1 +1,1 @@
-Meie projektiks on epood "kondekas", kus müüakse arvutikomponente. See projekt valmib "Veebirakenduste loomine" aine raames. Meeskonna liikmed on: Sander Pärn, Markus Saarniit ja Herman Meier.
+Meie projektiks on epood "kondekas", kus müüakse arvutikomponente. See projekt valmib aine "Veebirakenduste loomine" raames.   Meeskonna liikmed on: Sander Pärn, Markus Saarniit ja Herman Meier.
