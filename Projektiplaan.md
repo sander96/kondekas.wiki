@@ -10,7 +10,7 @@ Veebirakenduse tegemiseks kasutame **MEAN stack**i:
 * **N**ode.js
 
 Põhiliselt kasutame JavaScripti, TypeScripti ja HTML-i.  
-Testkeskkonnaks on Heroku: [testkeskkond](http://kondekas.herokuapp.com/).
+Testkeskkonnaks on Heroku: [kondekas.herokuapp](http://kondekas.herokuapp.com/).
 
 ## Meeskond
 
