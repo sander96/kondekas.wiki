@@ -20,7 +20,7 @@ Põhiliselt kasutame JavaScripti, TypeScripti ja HTML-i.
 Ülesandeid teeme iseseisvalt. Slackis hoiame üksteist oma tegevustega kursis. Probleemide tekkimisel arutame Slackis või saame kokku. Ülesandeid üritame jaotada võrdselt, vabatahtlikkuse alusel.
 
 ## Ligikaudne punktisumma arvutus
-* 99p viies etapis tehtud võtete eest.
+* 1. Etapp: 35.8p
 * 5p funktsionaalsuse eest.
 * ~72p jooksvalt
 * ~9p parim kaitsmine kolmel korral
