@@ -71,6 +71,8 @@ Testkeskkonnaks on Heroku: [kondekas.herokuapp](http://kondekas.herokuapp.com/).
 
 ### 6. Etapp (tagavara etapp)
 * Vahetulemuse puhul kontrollitavad tingimused (12p)
+* Ootamatustega tegelemine
 
 ### 7. Etapp (tagavara etapp)
 * Vahetulemuse puhul kontrollitavad tingimused (12p)
+* Ootamatustega tegelemine
