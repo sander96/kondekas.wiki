@@ -24,11 +24,15 @@
 * Kui isik on ostnud antud toodet, siis saab kirjutada arvustuse ning anda hinnangu.
 * Komponent, mis sisaldab sarnaseid tooteid.
 
-#Sisselogimise leht
-* Email + parool.
-* Google OAuth2.
-* ID-kaart.
+# Sisselogimise leht
+* Esimene võimalus: email, parool.
+* Teine võimalus: Google OAuth2 (Logi sisse Google kasutajaga).
+* Kolmas võimalus: ID-kaart.
 
+# registreerimise leht
+* Esimene võimalus: nimi, email, parool.
+* Teine võimalus: Google OAuth2 (registreeru Google kasutajaga).
+* Kolmas võimalus: ID-kaart.
 
 
 
