@@ -1,1 +1,1 @@
-Welcome to the kondekas wiki!
+Meie projektiks on epood "kondekas", kus müüakse arvutikomponente. See projekt valmib "Veebirakenduste loomine" aine raames. Meeskonna liikmed on: Sander Pärn, Markus Saarniit ja Herman Meier.
