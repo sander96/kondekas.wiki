@@ -13,6 +13,8 @@
 * Kui on liiga palju tooteid, siis on tooted jagatud mitme lehe peale.
 * Toote peale on võimalik vajutada, mille tulemusena suunatakse toote lehele.
 * Saab valida, kas otsingu tulemused esitatakse tabeli või nimekirjana.
+* [Pilt (tabel)](https://drive.google.com/open?id=1NV9ZrrUzhZz31-anbcHKpxVMiR-iMbnA)
+* [Pilt (nimekiri)](https://drive.google.com/open?id=1UUC6qKaF-BaQKNmjUyh6kn2bukFGJkax)
 
 # Toote leht
 * Info toote kohta: toote pilt, toote hind, toote keskmine hinnang, toote kogus laos ja toote kirjeldus.
