@@ -5,6 +5,7 @@
 * Komponent, mis sisaldab kõige suurema hinnanguga tooteid.
 * Komponent, mis sisaldab eripakkumisi (allahindlused, kampaaniad jms) tooteid.
 * Komponent, mis sisaldab kasutajale soovitatud tooteid, kui kasutaja on sisselogitud.
+![](https://drive.google.com/open?id=1m-Kb7BWsGvNOgbd30FGSkdO-d_G0ly1P)
 
 # Otsingutulemuste leht
 * Sisaldab tooteid mingi tunnuse alusel sorteeritud järjekorras.
