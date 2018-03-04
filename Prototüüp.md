@@ -14,14 +14,11 @@
 * Saab valida, kas otsingu tulemused esitatakse tabeli või nimekirjana.
 
 # Toote leht
-* Info toote kohta.
-* Toote pilt.
-* Toote hind.
-* Mitu toodet on laos alles.
+* Info toote kohta: toote pilt, toote hind, toote keskmine hinnang, toote kogus laos ja toote kirjeldus.
 * Nupp, mida vajutades lisatakse toode ostukorvi.
 * Nupp mida vajutades lisatakse toode kasutaja soovinimekirja.
-* Kasutajate hinnangud ja arvustused
-* Kui isik on ostnud antud toodet, siis saab kirjutada arvustuse ning anda hinnangu.
+* Toote ostnud kasutajate hinnangud ja arvustused
+* Kui kasutaja on ostnud antud toodet, siis saab kirjutada arvustuse ning anda hinnangu.
 * Komponent, mis sisaldab sarnaseid tooteid.
 
 # Sisselogimise leht
@@ -29,10 +26,39 @@
 * Teine võimalus: Google OAuth2 (Logi sisse Google kasutajaga).
 * Kolmas võimalus: ID-kaart.
 
-# registreerimise leht
+# Registreerimise leht
 * Esimene võimalus: nimi, email, parool.
 * Teine võimalus: Google OAuth2 (registreeru Google kasutajaga).
 * Kolmas võimalus: ID-kaart.
 
+# Töötaja leht
+* Kategooria lisamine/kustutamine.
+* Toote lisamine/kustutamine.
+* Toodete info muutmine.
 
+# Administraatori leht
+* Uute kasutajate loomine/eemaldamine.
+* Statistika: kui palju inimesi on lehte külastanud, IP aadressid, enim otsitud märksõnad, enim ostetud tooted.
+* Kogu töötaja lehe funktsionaalsus.
+
+# Tavakasutaja leht
+* Oma ostude ajalugu, millest saab tooteid eemaldada.
+* Oma soovinimekiri, millest saab tooteid eemaldada.
+
+# Meist leht
+* Kontakt
+* Lehekülje kirjeldus
+* Asukoht kaartil
+
+# Ostukorvi leht
+* Nimekiri ostukorvis olevates toodetest.
+* Kokkuvõtte ostukorvist tabelina.
+* Võimalus muuta toodete kogust ostukorvis.
+* Võimalus eemaldada tooteid ostukorvist.
+* Nupp, mida vajutades suunatakse ostu vormistamise lehele, kui kasutaja on sisselogitud.
+
+# Ostu vormistamise leht
+* Nupud kõikide toetatud pankadega ühendamiseks.
+* Kokkuvõte ostukorvist tabelina.
+* Nupp, mida vajutades suunatakse tagasi ostukorvi.
 
