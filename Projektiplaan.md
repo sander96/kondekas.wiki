@@ -43,6 +43,7 @@ Põhiliselt kasutame JavaScripti, TypeScripti ja HTML-i.
 * Automaatteavitus (1,4p)
 * Faililaadimisevorm (1,4p)
 * Leheosade hilisem laadimine (1,4p)
+* Agregeeritud andmete esitamine (1,4p)
 * Mitmekeelne kasutajaliides (4,2p)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1,4p)
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (4,2p)
