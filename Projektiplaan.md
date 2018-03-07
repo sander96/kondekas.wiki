@@ -1,5 +1,3 @@
-# Projektiplaan
-
 ## Tehnoloogiad
 
 Veebirakenduse tegemiseks kasutame **MEAN stack**i:
