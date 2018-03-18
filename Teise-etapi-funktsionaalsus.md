@@ -1,4 +1,4 @@
-### 2. Etapp
+# Teine Etapp
 
 * CDN failide test (1,4p)
 * Ajax viited (1,4p)
