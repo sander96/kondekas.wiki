@@ -1,0 +1,1 @@
+Autentimine (ID-kaart) 7,2p
