@@ -1,0 +1,1 @@
+Sellel etapil ei teinud projektile juurde midagi ja seis jäi samaks.
